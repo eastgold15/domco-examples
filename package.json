@@ -19,7 +19,7 @@
 		"prettier": "^3.5.3",
 		"turbo": "^2.5.0",
 		"typescript": "^5.8.3",
-		"vite": "^6.2.5"
+		"vite": "^6.3.5"
 	},
 	"dependencies": {
 		"uico": "^0.7.0"
